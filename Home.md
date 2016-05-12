@@ -13,7 +13,7 @@
   * Implement StubItemDAO
 
 ## Model setup
-First of all it is needed to instantiate Model and DatabaseFacade. Here is an implementation of Application class, where DatabaseFacade and Model were instantiated.
+First of all it is needed to instantiate _Model _and DatabaseFacade. Here is an implementation of Application class, where DatabaseFacade and Model were instantiated.
  public class TemplateApplication extends Application{  
 
     @Override
