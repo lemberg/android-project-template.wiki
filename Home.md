@@ -1,4 +1,18 @@
-Welcome to the android-project-template wiki!
+1. Welcome to the android-project-template wiki!
+
+1. Model setup
+  * DatabaseFacade
+1. Create LSClient
+1. Create server requests
+1. Perform server requests
+1. Application
+1. RecyclerAdapter
+1. SimpleListActivit
+1. Database
+1. DatabaseHelper
+1. Implement StubItemDAO
+
+
 
 # H1
 ## H2
