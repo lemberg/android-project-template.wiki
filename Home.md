@@ -15,7 +15,7 @@
 ## Model setup
 First of all it is needed to instantiate *Model* and DatabaseFacade. Here is an implementation of *Application* class, where *DatabaseFacade* and *Model* were instantiated.
 
- public class TemplateApplication extends Application{  
+>  public class TemplateApplication extends Application{  
 
     @Override
     public void onCreate() {
