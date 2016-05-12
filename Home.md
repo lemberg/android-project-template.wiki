@@ -6,8 +6,8 @@
   * Create server requests
   * Perform server requests
 1. Application
-1. RecyclerAdapter
-1. SimpleListActivit
+  * RecyclerAdapter
+  * SimpleListActivit
 1. Database
 1. DatabaseHelper
 1. Implement StubItemDAO
