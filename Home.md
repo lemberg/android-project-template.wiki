@@ -1,4 +1,4 @@
-1. Welcome to the android-project-template wiki!
+
 
 1. Model setup
   * DatabaseFacade
