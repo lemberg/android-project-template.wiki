@@ -1,7 +1,7 @@
 ## DatabaseHelper 
 
 To work with a database you need create a subclass of the *SQLiteOpenHelper* class. In this class you need to override the methods to create and update your database. The following gives an example of a *DatabaseHelper*  class .
-
+```
 public class DatabaseHelper extends SQLiteOpenHelper {
 
    private static final String DATABASE_NAME = "main_db";
@@ -39,10 +39,11 @@ public class DatabaseHelper extends SQLiteOpenHelper {
    }
 
 }
-
+```
 
 
 All queries to create set of tables are placed in string resources. For example, this snippet defines the table name and column names for a single table:
+```
 <resources>
     <string name="create_table_stub_items">
         create table stub_items(
@@ -54,12 +55,13 @@ All queries to create set of tables are placed in string resources. For example,
         )
     </string>
 </resources>
+```
 
 ## Implement StubItemDAO
 *public class StubItemDAO extends AbstractDAO<StubItemVO, String>*
 
 You need to extend *AbstractDAO* and implement abstract methods. The following gives an fragment of implementation of *StubItemDAOclass*. 
-
+```
 public class StubItemDAO extends AbstractDAO<StubItemVO, String> {
 
     private final static String TABLE_NAME = "stub_items";
@@ -123,4 +125,4 @@ public class StubItemDAO extends AbstractDAO<StubItemVO, String> {
         return item;
     }
 }
-
+```
