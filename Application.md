@@ -1,8 +1,3 @@
-1. Application
-  * RecyclerAdapter
-  * SimpleListActivit
-
-# Application
 
 ## StubRecyclerAdapter
 
