@@ -9,8 +9,8 @@
   * RecyclerAdapter
   * SimpleListActivit
 1. Database
-1. DatabaseHelper
-1. Implement StubItemDAO
+  * DatabaseHelper
+  * Implement StubItemDAO
 
 
 
