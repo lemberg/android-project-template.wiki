@@ -103,6 +103,25 @@ public class DatabaseFacade {
     }
 ```
 
+##Create server requests
+
+public class BaseRequestBuilder
+
+For example, here is an implementation of *BaseRequestBuilder*.
+```
+public class StubItemRequestBuilder extends BaseRequestBuilder {
+
+   public ItemRequestBuilder() {
+       setRequestMethod(BaseRequest.RequestMethod.GET);
+       setResponseFormat(BaseRequest.ResponseFormat.JSON);
+       Type listType = new TypeToken<List<StubItemVO>>() {}.getType();
+       setResponseClassSpecifier(listType);
+       setRequestURL(“set your url here”);
+   }
+}
+```
+
+
 # H1
 ## H2
 ### H3
