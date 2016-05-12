@@ -28,7 +28,7 @@ public class TemplateApplication extends Application{
 
 *public class Model*
 
-Model  is a singleton holder for LSClient and SimpleItemManager.  The following gives an fragment of Model class
+*Model*  is a singleton holder for *LSClient* and *SimpleItemManager*.  The following gives an fragment of *Model* class
 
 ```
 public class Model {
