@@ -1,3 +1,3 @@
 1. Application
-  * RecyclerAdapter
-  * SimpleListActivit
+  * [RecyclerAdapter](https://github.com/lemberg/android-project-template/wiki/Perform-server-requests)
+  * [SimpleListActivit ](https://github.com/lemberg/android-project-template/wiki/Perform-server-requests)
