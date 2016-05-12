@@ -28,6 +28,7 @@ First of all it is needed to instantiate *Model* and DatabaseFacade. Here is an 
 public class Model
 
 Model  is a singleton holder for LSClient and SimpleItemManager.  The following gives an fragment of Model class
+
 public class Model {
     private LSClient client;
     private SimpleItemManager simpleItemManager;
@@ -45,6 +46,7 @@ public class Model {
         simpleItemManager = new SimpleItemManager(client);
     }
 }
+
 
 
 
