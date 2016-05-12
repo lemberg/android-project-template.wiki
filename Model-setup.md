@@ -106,7 +106,7 @@ public class StubItemRequestBuilder extends BaseRequestBuilder {
    }
 }
 ```
-
+##Perform server requests
 
 *public class ItemStubManager extends*
 SynchronizedDatabaseManager<List<StubItemVO>, Bundle, String>
