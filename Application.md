@@ -2,9 +2,9 @@
   * RecyclerAdapter
   * SimpleListActivit
 
-# # Application
+# Application
 
-# StubRecyclerAdapter
+## StubRecyclerAdapter
 
 *public class StubRecyclerAdapter extends RecyclerView.Adapter<RecyclerAdapter.ViewHolder>*
 
@@ -27,7 +27,7 @@ public void disableDataLoad() {
 
 
 
-# SimpleListActivity
+## SimpleListActivity
 *public class SimpleListActivity extends BaseActivity*
 
 *SimpleListActivity* consists of *CoordinatorLayout* with wrap *RecyclerView*. It is using *RecyclerAdapter* to disable/enable data loading.
