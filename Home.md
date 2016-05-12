@@ -49,9 +49,57 @@ public class Model {
     }
 }
 ```
-DatabaseFacade
+##DatabaseFacade
+public class DatabaseFacade
 
+DatabaseFacade is a singleton that wraps DatabaseHelper and SQLiteDatabase. It is responsible for: open/close a database, create query, save/update/delete database table. You can use it without any changes. The following gives an fragment of implementation of DatabaseFacade class:
+```
+public class DatabaseFacade {
 
+    private static DatabaseFacade instance;
+
+    private DatabaseHelper dbHelper;
+    private SQLiteDatabase db;
+    private final Context context;
+    private int openCounter = 0;
+
+    public synchronized DatabaseFacade open()
+            throws SQLException {
+
+        if (openCounter == 0) {
+            this.dbHelper = new DatabaseHelper(this.context);
+            this.db = this.dbHelper.getWritableDatabase();
+        }
+
+        this.openCounter++;
+        return this;
+    }
+
+    public synchronized void close() {
+        if (openCounter == 1) {
+            this.db.close();
+            this.dbHelper.close();
+        }
+
+        openCounter--;
+    }
+
+    public Cursor query(String theQuery, String[] selectionArgs) {
+        return db.rawQuery(theQuery, selectionArgs);
+    }
+
+    public long save(String theTable, ContentValues theValues) {
+        return db.insert(theTable, null, theValues);
+    }
+
+    public int delete(String theTable, String theWhereClause, String[] whereArgs) {
+        return db.delete(theTable, theWhereClause, whereArgs);
+    }
+
+    public int clearTable(String theTable) {
+        return this.delete(theTable, null, null);
+    }
+```
 
 # H1
 ## H2
