@@ -14,18 +14,19 @@
 
 ## Model setup
 First of all it is needed to instantiate *Model* and DatabaseFacade. Here is an implementation of *Application* class, where *DatabaseFacade* and *Model* were instantiated.
+```
+public class TemplateApplication extends Application{  
+ 
+     @Override
+    public void onCreate() {
+         super.onCreate();    
+        DatabaseFacade.instance(this);
+          Model.instance(this);
+     }
+ }
+```
 
->  public class TemplateApplication extends Application{  
->  
->      @Override
->      public void onCreate() {
->          super.onCreate();    
->          DatabaseFacade.instance(this);
->          Model.instance(this);
->      }
->  }
-
-public class Model
+*public class Model*
 
 Model  is a singleton holder for LSClient and SimpleItemManager.  The following gives an fragment of Model class
 
@@ -50,9 +51,10 @@ public class Model {
 }
 ```
 ##DatabaseFacade
-public class DatabaseFacade
 
-DatabaseFacade is a singleton that wraps DatabaseHelper and SQLiteDatabase. It is responsible for: open/close a database, create query, save/update/delete database table. You can use it without any changes. The following gives an fragment of implementation of DatabaseFacade class:
+*public class DatabaseFacade*
+
+*DatabaseFacade* is a singleton that wraps *DatabaseHelper* and *SQLiteDatabase*. It is responsible for: open/close a database, create query, save/update/delete database table. You can use it without any changes. The following gives an fragment of implementation of *DatabaseFacade* class:
 ```
 public class DatabaseFacade {
 
