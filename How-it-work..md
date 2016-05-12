@@ -120,8 +120,7 @@ public class StubItemRequestBuilder extends BaseRequestBuilder {
 ```
 ##Perform server requests
 
-*public class ItemStubManager extends*
-SynchronizedDatabaseManager<List<StubItemVO>, Bundle, String>
+*public class ItemStubManager extends SynchronizedDatabaseManager<List<StubItemVO>, Bundle, String>*
 
 In order to perform server request *SynchrondizedDatabaseManager* should be extended. For each request a separate manager should be created. Then it is needed to create fetch request in *getFetchRequest()* method. For example, here's an implementation of *SynchronizedDatabaseManager* that uses some of the commands shown above:
 ```
