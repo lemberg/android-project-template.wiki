@@ -106,6 +106,7 @@ StubItemManager  allows:
 
 ##BaseRequestBuilder 
 *public class BaseRequestBuilder*
+
 *BaseRequestBuilder* is optional to use. It can be used to simplify request creation
 
 BaseRequestBuilder class  is used to:
