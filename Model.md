@@ -1,11 +1,21 @@
 1. Model setup
-  * DatabaseFacade
-  * Create LSClient
-  * Create server requests
-  * Perform server requests
+  * DatabaseFacade  template
+  * Server requests template
 1. Application
-  * RecyclerAdapter
-  * SimpleListActivit
+  * RecyclerViewAdapter  template
+  * Activity  template
 1. Database
-  * DatabaseHelper
-  * Implement StubItemDAO
+  * DatabaseHelper  template
+  * Data access object  template
+
+1. Model setup
+DatabaseFacade  template
+Server requests template
+Create server requests
+Perform server requests
+1. Application
+RecyclerViewAdapter  template
+Activity  template
+1. Database
+DatabaseHelper  template
+Data access object  template
