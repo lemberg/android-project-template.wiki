@@ -1,0 +1,14 @@
+1. API
+  * Model
+  * LoginManager
+  * StubItemManager
+  * BaseRequestBuilder
+  * StubItemRequestBuilder
+1. Application
+  * PaginatedStubRecyclerAdapter
+  * MainActivity
+  * StubItemVO
+1. Database
+  * DatabaseHelper
+  * DatabaseFacade
+  * StubItemDAO
