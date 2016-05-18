@@ -44,8 +44,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
 }
 ```
-Note
-All queries to create set of tables are placed in string resources
+**Note**
+`All queries to create set of tables are placed in string resources`
 
 ###DatabaseFacade 
 *public static class DatabaseFacade*
