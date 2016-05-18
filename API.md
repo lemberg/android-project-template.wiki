@@ -1,6 +1,6 @@
 ##API
 ###Model 
-Model is a holder for managers (for each request separate manager should be implemented, in our case they are: LoginManager and StubItemManager), also here is created RequestQueue and LSClient instance. 
+*Model* is a holder for managers (for each request separate manager should be implemented, in our case they are: *LoginManager* and *StubItemManager*), also here is created *RequestQueue* and *LSClient* instance. 
 
 You can use constructors to specify request queue or/and login manager.
 ```
@@ -45,9 +45,9 @@ public class Model {
 ```
 
 
-Volley RequestQueue implementation uses internal cache only by default, so is implemented another, that allows external cache usage. 
+Volley *RequestQueue* implementation uses internal cache only by default, so is implemented another, that allows external cache usage. 
 
-Model singleton is instantiated in application class.
+*Model* singleton is instantiated in application class.
 ```
  public class TemplateApplication extends Application{  
 
@@ -59,7 +59,7 @@ Model singleton is instantiated in application class.
 }
 ```
 
-The following graphic shows relations between Model and LSLibrary.
+The following graphic shows relations between Model and *LSLibrary*.
 
 
 
