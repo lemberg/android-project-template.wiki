@@ -123,13 +123,12 @@ BaseRequestBuilder class  is used to:
 * set error response class specifier (class or Type, that returns as parsed error response field of ResultData object)
 
 ##StubItemRequestBuilder 
-public class StubItemRequestBuilder
-extends BaseRequestBuilder
+*public class StubItemRequestBuilder extends BaseRequestBuilder*
 
-StubItemRequestBuilder is a sample of request creation. All requests can inherit BaseRequestBuilder. 
+*StubItemRequestBuilder* is a sample of request creation. All requests can inherit *BaseRequestBuilder*. 
 
-For example, here is an implementation of BaseRequestBuilder that uses some of the commands shown above:
-
+For example, here is an implementation of *BaseRequestBuilder* that uses some of the commands shown above:
+```
 public class StubItemRequestBuilder extends BaseRequestBuilder
 {
     private String pageId;
@@ -147,3 +146,4 @@ public class StubItemRequestBuilder extends BaseRequestBuilder
     protected String getPath() {
         return “your url”;    }
 }
+```
