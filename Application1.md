@@ -44,12 +44,7 @@ public void disableDataLoad() {
 }
 ```
 Figure below shows next page load shema.
-
-
-
-
-Diagram 2
-(Ми починаємо завантажувати наступну сторінку, коли до конця попередньої залишилося N елементів, в даному ивпадку N = 3)
+![Diagram 1](https://github.com/lemberg/android-project-template/blob/project_wiki/wiki_images/image03.png)
 
 ###MainActivity 
 *public final class MainActivity extends BaseActivity*
