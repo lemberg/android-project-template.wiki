@@ -48,7 +48,7 @@ public class Model {
 Volley RequestQueue implementation uses internal cache only by default, so is implemented another, that allows external cache usage. 
 
 Model singleton is instantiated in application class.
-
+```
  public class TemplateApplication extends Application{  
 
     @Override
@@ -57,7 +57,7 @@ Model singleton is instantiated in application class.
         Model.instance(this);
     }
 }
-
+```
 
 The following graphic shows relations between Model and LSLibrary.
 
@@ -84,43 +84,43 @@ Responsibilities:
 *LSClient* can be set into it. Сlient is used to generate requests and attach them to request queue.
 
 StubItemManager  allows:
-Pulling Page using page id.
-
+* Pulling Page using page id.
+```
    public Object pullPage(String id) { return null; }
-
-Synchronized storing or restoring of response into database using DAO.
+```
+* Synchronized storing or restoring of response into database using DAO.
 (tag is used to identify the request). Its syntax is given below.
 
-
+```
     @Override
     protected boolean synchronizedStoreResponse(List<StubItemVO> response, String tag) {
         return true;
     }
     @Override
     protected List<StubItemVO> synchronizedRetoreResponse(String tag) {  return  null;  }
-
+```
 
 
 
 
 
 ##BaseRequestBuilder 
-public class BaseRequestBuilder
-BaseRequestBuilder is optional to use. It can be used to simplify request creation
+*public class BaseRequestBuilder*
+*BaseRequestBuilder* is optional to use. It can be used to simplify request creation
 
 BaseRequestBuilder class  is used to:
-set request url
-set request method (GET,  POST,  PATCH, DELETE, PUT, HEAD, OPTIONS, TRACE)
-set request format (JSON, XML, JSON_HAL, TEXT, MULTIPART)
-set response format (JSON, XML, JSON_HAL, TEXT, BYTE, IMAGE)
-set request header(s)
-add request header(s)
-set post parameter(s)
-add post parameter(s)
-add get parameter(s)
-set object to post (object to be serialized to post body)
-set response class specifier (class or Type, that returns as parsed error response field of ResultData object)
-set error response class specifier (class or Type, that returns as parsed error response field of ResultData object)
+* set request url
+* set request method (GET,  POST,  PATCH, DELETE, PUT, HEAD, OPTIONS, TRACE)
+* set request format (JSON, XML, JSON_HAL, TEXT, MULTIPART)
+* set response format (JSON, XML, JSON_HAL, TEXT, BYTE, IMAGE)
+* set request header(s)
+* add request header(s)
+* set post parameter(s)
+* add post parameter(s)
+* add get parameter(s)
+* set object to post (object to be serialized to post body)
+* set response class specifier (class or Type, that returns as parsed error response field of ResultData object)
+* set error response class specifier (class or Type, that returns as parsed error response field of ResultData object)
 
 ##StubItemRequestBuilder 
 public class StubItemRequestBuilder
