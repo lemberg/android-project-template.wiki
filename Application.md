@@ -1,3 +1,6 @@
+  * PaginatedStubRecyclerAdapter
+  * MainActivity
+  * StubItemVO
 ##Application
 ###PaginatedStubRecyclerAdapter 
 *public class PaginatedStubRecyclerAdapter extends RecyclerView.Adapter<PaginatedStubRecyclerAdapter.ViewHolder>*
