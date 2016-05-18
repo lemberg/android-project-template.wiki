@@ -1,9 +1,9 @@
-#API
-##Model 
+##API
+###Model 
 Model is a holder for managers (for each request separate manager should be implemented, in our case they are: LoginManager and StubItemManager), also here is created RequestQueue and LSClient instance. 
 
 You can use constructors to specify request queue or/and login manager.
-
+```
 public class Model {
 
     private LSClient client;
@@ -42,7 +42,7 @@ public class Model {
         stubManager = new ItemStubManager(client);
     }
 }
-
+```
 
 
 Volley RequestQueue implementation uses internal cache only by default, so is implemented another, that allows external cache usage. 
@@ -64,21 +64,18 @@ The following graphic shows relations between Model and LSLibrary.
 
 Diagram 1
 
-
-(LSClient знаходиться в середині LSLibrary та взаємодія з Web API . Model є обгортокю для менеджерів. Стрілками показані потоки даних. LSClient отримує дані з веб сервера і передає їх в DAO де вони зберігаються в базі даних(БД) . Кожен з менеджерів взаэмодіяє б БД через DAO. Менеджери відправляють запит на сервер напряму, тобто без участі DAO)
-
-LoginManager 
-public class LoginManager 
-implements ILoginManager
+###LoginManager 
+*public class LoginManager implements ILoginManager*
 
 Responsibilities:
-Create Login request. that is responsible for login data fetch with no user interaction, if it is required during runtime.
-Indicate whether login session can be restored
-Add necessary authentication data to request headers 
-Add necessary post/get parameters
-Synchronously restore login data in case of failure (if it is possible)
-Logout
-StubItemManager 
+1. Create Login request. that is responsible for login data fetch with no user interaction, if it is required during runtime.
+1. Indicate whether login session can be restored
+1. Add necessary authentication data to request headers 
+1. Add necessary post/get parameters
+1. Synchronously restore login data in case of failure (if it is possible)
+1. Logout
+
+*StubItemManager*
 public class StubItemManager extends SynchronizedDatabaseManager<List<StubItemVO>, Bundle, String>
 
 StubItemManager is only a sample manager. StubItemManager can inherit SynchrondizedDatabaseManager  if it is needed to work with SQLite Database and perform synchronized transaction, or, if  it is not needed, StubItemManager can inherit   BaseItemManager. 
