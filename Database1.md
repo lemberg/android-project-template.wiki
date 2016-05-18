@@ -1,7 +1,7 @@
 ###DatabaseHelper 
 *public class DatabaseHelper extends SQLiteOpenHelper*
 
-For managing all the operations related to the database , an helper class has been given and is called *SQLiteOpenHelper*. To use *SQLiteOpenHelper*, create a subclass that overrides the *onCreate()*, *onUpgrade()* and *onOpen()* callback methods. The *onUpgrade(*) method will simply delete all existing data and re-create the table.
+For managing all the operations related to the database , an helper class has been given and is called *SQLiteOpenHelper*. To use *SQLiteOpenHelper*, create a subclass that overrides the *onCreate()*, *onUpgrade()* and *onOpen()* callback methods. The *onUpgrade()* method will simply delete all existing data and re-create the table.
 
 For example, here's an implementation of *SQLiteOpenHelper* that uses some of the commands shown above:
 
@@ -66,13 +66,10 @@ It is used to:
 Data access object (DAO) will be used to manage the data. The DAO is responsible for handling the database connection and for accessing and modifying the data. It will also fetch value objects from database.
 
 DAO allows the following methods:
-get/update/save object from database.
-read/remove Items for page Id from database.
+* get/update/save object from database.
+* read/remove Items for page Id from database.
 
 The following figure shows retrieve data from database:
 
 
-
-Diagram 3
-
-(DatabaseFacade виступаю обгорткою для SQLite Database. Стрілками показані потоки даних())
+![Diagram 3](https://github.com/lemberg/android-project-template/blob/project_wiki/wiki_images/image01.png)
