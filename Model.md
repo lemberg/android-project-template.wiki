@@ -4,7 +4,7 @@
   * StubItemManager
   * BaseRequestBuilder
   * StubItemRequestBuilder
-1. [Application](https://github.com/lemberg/android-project-template/wiki/How-To-Use)
+1. [Application](https://github.com/lemberg/android-project-template/wiki/Application1)
   * PaginatedStubRecyclerAdapter
   * MainActivity
   * StubItemVO
