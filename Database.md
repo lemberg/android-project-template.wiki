@@ -1,3 +1,7 @@
+  * DatabaseHelper
+  * DatabaseFacade
+  * StubItemDAO
+
 ###DatabaseHelper 
 *public class DatabaseHelper extends SQLiteOpenHelper*
 
