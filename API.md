@@ -62,12 +62,14 @@ Model singleton is instantiated in application class.
 The following graphic shows relations between Model and LSLibrary.
 
 
-Diagram 1
+
+![Diagram 1](https://github.com/lemberg/android-project-template/blob/project_wiki/wiki_images/image06.png)
 
 ###LoginManager 
 *public class LoginManager implements ILoginManager*
 
 Responsibilities:
+
 1. Create Login request. that is responsible for login data fetch with no user interaction, if it is required during runtime.
 1. Indicate whether login session can be restored
 1. Add necessary authentication data to request headers 
@@ -75,11 +77,11 @@ Responsibilities:
 1. Synchronously restore login data in case of failure (if it is possible)
 1. Logout
 
-*StubItemManager*
-public class StubItemManager extends SynchronizedDatabaseManager<List<StubItemVO>, Bundle, String>
+###StubItemManager
+*public class StubItemManager extends SynchronizedDatabaseManager<List<StubItemVO>, Bundle, String>*
 
-StubItemManager is only a sample manager. StubItemManager can inherit SynchrondizedDatabaseManager  if it is needed to work with SQLite Database and perform synchronized transaction, or, if  it is not needed, StubItemManager can inherit   BaseItemManager. 
-LSClient can be set into it. Сlient is used to generate requests and attach them to request queue.
+*StubItemManager* is only a sample manager. *StubItemManager* can inherit *SynchrondizedDatabaseManager*  if it is needed to work with *SQLite Database* and perform synchronized transaction, or, if  it is not needed, *StubItemManager* can inherit *BaseItemManager*. 
+*LSClient* can be set into it. Сlient is used to generate requests and attach them to request queue.
 
 StubItemManager  allows:
 Pulling Page using page id.
