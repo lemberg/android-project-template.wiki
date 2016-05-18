@@ -1,14 +1,14 @@
-1. API
+1. [API](https://github.com/lemberg/android-project-template/wiki/API)
   * Model
   * LoginManager
   * StubItemManager
   * BaseRequestBuilder
   * StubItemRequestBuilder
-1. Application
+1. [Application](https://github.com/lemberg/android-project-template/wiki/How-To-Use)
   * PaginatedStubRecyclerAdapter
   * MainActivity
   * StubItemVO
-1. Database
+1. [Database](https://github.com/lemberg/android-project-template/wiki/How-To-Use)
   * DatabaseHelper
   * DatabaseFacade
   * StubItemDAO
