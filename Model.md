@@ -1,7 +1,7 @@
 
 ## API
 
-#### Model
+##### Model
 
 *Model* is a holder for managers (for each request separate manager should be implemented, in our case they are: *LoginManager* and *StubItemManager*), also here is created *RequestQueue* and *LSClient* instance. 
 
