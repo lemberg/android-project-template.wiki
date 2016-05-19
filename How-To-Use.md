@@ -8,6 +8,8 @@
   * DatabaseHelper  template
   * Data access object  template
 
+******
+
 ## Model setup
 Required to instantiate *Model* and *DatabaseFacade*. 
 ```
@@ -64,6 +66,7 @@ public class ItemStubManager extends SynchronizedDatabaseManager<List<StubItemVO
 
 In order to perform server request SynchrondizedDatabaseManager should be extended. For each request a separate manager should be created. Then it is needed to create a fetch request in getFetchRequest() method. 
 
+***
 ##Application
 ### RecyclerViewAdapter  template
 public class StubRecyclerAdapter extends RecyclerView.Adapter<RecyclerAdapter.ViewHolder>
@@ -114,6 +117,7 @@ private StubItemAdapter adapter;
     }
 }
 ```
+***
 ## Database
 ### DatabaseHelper template
 To work with a database you need create a subclass of the SQLiteOpenHelper class. In this class you need to override the methods to create and update your database.
