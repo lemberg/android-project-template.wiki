@@ -32,6 +32,7 @@ This feature allows user to reject or attach similar simultaneous requests to th
 myClient.setDuplicateRequestPolicy(DuplicateRequestPolicy.ATTACH);
 ```
 There are 3 request policy's type:
+
 ALLOW - all requests are performed
 ATTACH - only first unique request from queue will be performed all other listeners will be attached to this request and triggered.
 REJECT - only first unique request from queue will be performed and it's listener triggered. onCancel() listener method will be called for all requests skipped.
