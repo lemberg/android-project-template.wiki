@@ -1,8 +1,3 @@
-###1. Activity result receiving in nested fragment workaround
-1. Fragment's callbacks feature
-1. LSImageView
-1. Duplicate request filter
-
 ###Activity result receiving in nested fragment workaround
 Large nested fragments have a problem with getting a Result from an Activity. Workaround is provided for nested fragments activity execution for result issue (parent activity must be inherited from corresponding) ,  as indicated by the following graphic.
 
