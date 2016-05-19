@@ -1,5 +1,7 @@
 
-##API
+## API
+
+#### Model
 
 *Model* is a holder for managers (for each request separate manager should be implemented, in our case they are: *LoginManager* and *StubItemManager*), also here is created *RequestQueue* and *LSClient* instance. 
 
@@ -66,7 +68,7 @@ The following graphic shows relations between Model and *LSLibrary*.
 
 ![Diagram 1](https://github.com/lemberg/android-project-template/blob/project_wiki/wiki_images/image06.png)
 
-###LoginManager 
+####LoginManager 
 *public class LoginManager implements ILoginManager*
 
 Responsibilities:
@@ -78,7 +80,7 @@ Responsibilities:
 1. Synchronously restore login data in case of failure (if it is possible)
 1. Logout
 
-###StubItemManager
+####StubItemManager
 *public class StubItemManager extends SynchronizedDatabaseManager<List<StubItemVO>, Bundle, String>*
 
 *StubItemManager* is only a sample manager. *StubItemManager* can inherit *SynchrondizedDatabaseManager*  if it is needed to work with *SQLite Database* and perform synchronized transaction, or, if  it is not needed, *StubItemManager* can inherit *BaseItemManager*. 
@@ -105,7 +107,7 @@ StubItemManager  allows:
 
 
 
-##BaseRequestBuilder 
+####BaseRequestBuilder 
 *public class BaseRequestBuilder*
 
 *BaseRequestBuilder* is optional to use. It can be used to simplify request creation
@@ -124,7 +126,7 @@ BaseRequestBuilder class  is used to:
 * set response class specifier (class or Type, that returns as parsed error response field of ResultData object)
 * set error response class specifier (class or Type, that returns as parsed error response field of ResultData object)
 
-##StubItemRequestBuilder 
+####StubItemRequestBuilder 
 *public class StubItemRequestBuilder extends BaseRequestBuilder*
 
 *StubItemRequestBuilder* is a sample of request creation. All requests can inherit *BaseRequestBuilder*. 
@@ -151,7 +153,7 @@ public class StubItemRequestBuilder extends BaseRequestBuilder
 ```
 ## Application
 
-###PaginatedStubRecyclerAdapter 
+####PaginatedStubRecyclerAdapter 
 *public class PaginatedStubRecyclerAdapter extends RecyclerView.Adapter<PaginatedStubRecyclerAdapter.ViewHolder>*
 
 *PaginatedStubRecyclerAdapter*  is a sample Adapter for *RecyclerView*.  It’s main feature is possibility to handle pagination. 
@@ -198,7 +200,7 @@ public void disableDataLoad() {
 Figure below shows next page load shema.
 ![Diagram 1](https://github.com/lemberg/android-project-template/blob/project_wiki/wiki_images/image03.png)
 
-###MainActivity 
+####MainActivity 
 *public final class MainActivity extends BaseActivity*
 
 *SimpleListActivity* consists of *CoordinatorLayout* with wrap *RecyclerView*. This class enables data loading in *onCreate* method and disables data loading in *onDestroy* method. 
@@ -226,13 +228,13 @@ private StubItemAdapter adapter;
         }
     }
 ```
-###StubItemVO
+####StubItemVO
 *public class StubItemVO extends AbstractVO*
 
 This class contains data that will be saved in the database and shown in the user interface.
 
 ##Database
-###DatabaseHelper 
+####DatabaseHelper 
 *public class DatabaseHelper extends SQLiteOpenHelper*
 
 For managing all the operations related to the database , an helper class has been given and is called *SQLiteOpenHelper*. To use *SQLiteOpenHelper*, create a subclass that overrides the *onCreate()*, *onUpgrade()* and *onOpen()* callback methods. The *onUpgrade()* method will simply delete all existing data and re-create the table.
@@ -281,7 +283,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 **Note**
 `All queries to create set of tables are placed in string resources`
 
-###DatabaseFacade 
+####DatabaseFacade 
 *public static class DatabaseFacade*
 
 DatabaseFacade is a singleton that wraps DatabaseHelper and SQLiteDatabase. 
@@ -294,8 +296,8 @@ It is used to:
 * get all records
 * clear table
 * StubItemDAO 
-
-###public class StubItemDAO extends AbstractDAO
+####StubItemDAO 
+*public class StubItemDAO extends AbstractDAO*
 
 Data access object (DAO) will be used to manage the data. The DAO is responsible for handling the database connection and for accessing and modifying the data. It will also fetch value objects from database.
 
