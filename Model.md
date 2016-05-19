@@ -73,12 +73,12 @@ The following graphic shows relations between Model and *LSLibrary*.
 
 Responsibilities:
 
-1. Create Login request. that is responsible for login data fetch with no user interaction, if it is required during runtime.
-1. Indicate whether login session can be restored
-1. Add necessary authentication data to request headers 
-1. Add necessary post/get parameters
-1. Synchronously restore login data in case of failure (if it is possible)
-1. Logout
+1. Create Login request. that is responsible for login data fetch with no user interaction, if it is required during runtime;
+1. Indicate whether login session can be restored;
+1. Add necessary authentication data to request headers ;
+1. Add necessary post/get parameters;
+1. Synchronously restore login data in case of failure (if it is possible);
+1. Logout.
 
 ####StubItemManager
 *public class StubItemManager extends SynchronizedDatabaseManager<List<StubItemVO>, Bundle, String>*
@@ -113,18 +113,18 @@ StubItemManager  allows:
 *BaseRequestBuilder* is optional to use. It can be used to simplify request creation
 
 BaseRequestBuilder class  is used to:
-* set request url
-* set request method (GET,  POST,  PATCH, DELETE, PUT, HEAD, OPTIONS, TRACE)
-* set request format (JSON, XML, JSON_HAL, TEXT, MULTIPART)
-* set response format (JSON, XML, JSON_HAL, TEXT, BYTE, IMAGE)
-* set request header(s)
-* add request header(s)
-* set post parameter(s)
-* add post parameter(s)
-* add get parameter(s)
-* set object to post (object to be serialized to post body)
-* set response class specifier (class or Type, that returns as parsed error response field of ResultData object)
-* set error response class specifier (class or Type, that returns as parsed error response field of ResultData object)
+* set request url;
+* set request method (GET,  POST,  PATCH, DELETE, PUT, HEAD, OPTIONS, TRACE);
+* set request format (JSON, XML, JSON_HAL, TEXT, MULTIPART);
+* set response format (JSON, XML, JSON_HAL, TEXT, BYTE, IMAGE);
+* set request header(s);
+* add request header(s);
+* set post parameter(s);
+* add post parameter(s);
+* add get parameter(s);
+* set object to post (object to be serialized to post body);
+* set response class specifier (class or Type, that returns as parsed error response field of ResultData object);
+* set error response class specifier (class or Type, that returns as parsed error response field of ResultData object).
 
 ####StubItemRequestBuilder 
 *public class StubItemRequestBuilder extends BaseRequestBuilder*
@@ -159,9 +159,9 @@ public class StubItemRequestBuilder extends BaseRequestBuilder
 *PaginatedStubRecyclerAdapter*  is a sample Adapter for *RecyclerView*.  It’s main feature is possibility to handle pagination. 
 
 It can: 
-* enable data load
-* disable data load
-* load next page (preloading page offset)
+* enable data load;
+* disable data load;
+* load next page (preloading page offset).
 
 The following methods are used to load next page
 ```
@@ -303,7 +303,7 @@ It is used to:
 Data access object (DAO) will be used to manage the data. The DAO is responsible for handling the database connection and for accessing and modifying the data. It will also fetch value objects from database.
 
 DAO allows the following methods:
-* get/update/save object from database.
+* get/update/save object from database;
 * read/remove Items for page Id from database.
 
 The following figure shows retrieve data from database:
