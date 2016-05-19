@@ -1,13 +1,3 @@
-1. Model setup
-  * DatabaseFacade  template
-  * Server requests template
-1. Application
-  * RecyclerViewAdapter  template
-  * Activity  template
-1. Database
-  * DatabaseHelper  template
-  * Data access object  template
-
 ******
 
 ## Model setup
@@ -35,14 +25,14 @@ public class Model {
     }
 }
 ```
-### DatabaseFacade  template 
+#### DatabaseFacade  template 
 ```
 public class DatabaseFacade
 ```
 *DatabaseFacade* is a singleton that wraps *DatabaseHelper* and *SQLiteDatabase*. It is responsible for: open/close a database, create query, save/update/delete database table. You can use it without any changes. 
 
-### Server requests template
-#### Create server requests
+#### Server requests template
+##### Create server requests
 ```public class BaseRequestBuilder```
 
 For example, here is an implementation of *BaseRequestBuilder*.
@@ -59,7 +49,7 @@ public class StubItemRequestBuilder extends BaseRequestBuilder {
 }
 ```
 
-#### Perform server requests
+##### Perform server requests
 ```
 public class ItemStubManager extends SynchronizedDatabaseManager<List<StubItemVO>, Bundle, String>
 ```
@@ -68,7 +58,7 @@ In order to perform server request SynchrondizedDatabaseManager should be extend
 
 ***
 ##Application
-### RecyclerViewAdapter  template
+#### RecyclerViewAdapter  template
 public class StubRecyclerAdapter extends RecyclerView.Adapter<RecyclerAdapter.ViewHolder>
 
 The main feature of RecyclerAdapteris is a possibility to load feed. For example, the following methods are useful to load page. 
@@ -89,7 +79,7 @@ public void disableDataLoad() {
 
 
 
-### Activity  template
+#### Activity  template
 ```
 public class SimpleListActivity extends BaseActivity
 ```
@@ -119,7 +109,7 @@ private StubItemAdapter adapter;
 ```
 ***
 ## Database
-### DatabaseHelper template
+#### DatabaseHelper template
 To work with a database you need create a subclass of the SQLiteOpenHelper class. In this class you need to override the methods to create and update your database.
 
 All queries to create set of tables are placed in string resources. For example, this snippet defines the table name and column names for a single table:
@@ -136,7 +126,7 @@ All queries to create set of tables are placed in string resources. For example,
     </string>
 </resources>
 ```
-### Data access object  template
+#### Data access object  template
 
 ```
 public class StubItemDAO extends AbstractDAO<StubItemVO, String>
