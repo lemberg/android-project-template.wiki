@@ -86,7 +86,7 @@ public void disableDataLoad() {
 
 
 
-#### Activity  template
+### Activity  template
 ```
 public class SimpleListActivity extends BaseActivity
 ```
@@ -113,7 +113,7 @@ private StubItemAdapter adapter;
         }
     }
 }
-
+```
 ## Database
 ### DatabaseHelper template
 To work with a database you need create a subclass of the SQLiteOpenHelper class. In this class you need to override the methods to create and update your database.
@@ -133,6 +133,7 @@ All queries to create set of tables are placed in string resources. For example,
 </resources>
 ```
 ### Data access object  template
+
 ```
 public class StubItemDAO extends AbstractDAO<StubItemVO, String>
 ```
