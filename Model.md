@@ -1,25 +1,6 @@
-1. [API](https://github.com/lemberg/android-project-template/wiki/API)
-  * Model
-  * LoginManager
-  * StubItemManager
-  * BaseRequestBuilder
-  * StubItemRequestBuilder
-1. [Application](https://github.com/lemberg/android-project-template/wiki/Application)
-  * PaginatedStubRecyclerAdapter
-  * MainActivity
-  * StubItemVO
-1. [Database](https://github.com/lemberg/android-project-template/wiki/Database)
-  * DatabaseHelper
-  * DatabaseFacade
-  * StubItemDAO
 
-  * Model
-  * LoginManager
-  * StubItemManager
-  * BaseRequestBuilder
-  * StubItemRequestBuilder
+##API
 
-###Model 
 *Model* is a holder for managers (for each request separate manager should be implemented, in our case they are: *LoginManager* and *StubItemManager*), also here is created *RequestQueue* and *LSClient* instance. 
 
 You can use constructors to specify request queue or/and login manager.
@@ -168,10 +149,7 @@ public class StubItemRequestBuilder extends BaseRequestBuilder
         return “your url”;    }
 }
 ```
-
-  * PaginatedStubRecyclerAdapter
-  * MainActivity
-  * StubItemVO
+## Application
 
 ###PaginatedStubRecyclerAdapter 
 *public class PaginatedStubRecyclerAdapter extends RecyclerView.Adapter<PaginatedStubRecyclerAdapter.ViewHolder>*
@@ -253,10 +231,7 @@ private StubItemAdapter adapter;
 
 This class contains data that will be saved in the database and shown in the user interface.
 
-  * DatabaseHelper
-  * DatabaseFacade
-  * StubItemDAO
-
+##Database
 ###DatabaseHelper 
 *public class DatabaseHelper extends SQLiteOpenHelper*
 
