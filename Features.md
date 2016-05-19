@@ -1,24 +1,22 @@
+***
 ###Activity result receiving in nested fragment workaround
 Large nested fragments have a problem with getting a Result from an Activity. Workaround is provided for nested fragments activity execution for result issue (parent activity must be inherited from corresponding) ,  as indicated by the following graphic.
 
 *(YourActivty extends ActivityResultFixActivity,  YourFragment extends ActivityResultFixFragment)*
 ![](https://github.com/lemberg/android-project-template/blob/project_wiki/wiki_images/image00.png)
 
-
+***
 ###Fragment's callbacks feature
 Provided workaround for nested fragment's callbacks listening issue. Use notifyFragmentAction method to notify all fragments about event. Parent activity and fragment must be inherited from corresponding, such is depicted in the following picture.
 
 ![](https://github.com/lemberg/android-project-template/blob/project_wiki/wiki_images/image05.png)
 
 
-
-Diagram 5
-
 (CallbackFragment implements OnFragmentCallbackListener
 FragmentCallbackActivity implements OnFragmentCallbackListener
 BaseActivity extends ActivityResultFixActivity
 BaseFragment extends ActivityResultFixFragment)
-
+***
 ###LSImageView 
 *public class LSImageView extends ImageView*
 
