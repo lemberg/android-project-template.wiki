@@ -296,6 +296,7 @@ It is used to:
 * get all records
 * clear table
 * StubItemDAO 
+
 ####StubItemDAO 
 *public class StubItemDAO extends AbstractDAO*
 
