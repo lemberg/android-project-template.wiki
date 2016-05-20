@@ -1,5 +1,4 @@
 ******
-
 ## Model setup
 Required to instantiate *Model* and *DatabaseFacade*. 
 ```
